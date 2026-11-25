@@ -1,5 +1,7 @@
 package StudentAverageConsole;
 
+import java.io.IOException;
+
 import java.util.*;
 
 import FileHandlingForStudentGrade.GradeFileService;
@@ -25,14 +27,29 @@ public class Main {
 
 			System.out.println("Letter Grade: " + letterGrade);
 
-			GradeFileService.saveResult(model, average, letterGrade);
+			try {
+				GradeFileService.saveResult(model, average, letterGrade);
+				
+				System.out.println("Result saved to grade_history.txt");
+				
+			} catch (IOException e) {
+				System.out.println("Cannot save file : "+e.getMessage());
+			}
 
 			System.out.print("Do you want to continue (y/n)? ");
 			ans = scanner.nextLine().trim();
 
 		} while (ans.equalsIgnoreCase("y"));
 		
-		GradeFileService.showHistory();
+		try {
+			
+			System.out.println("\n--- Grade History ---");
+		
+			GradeFileService.showHistory();
+		} catch (IOException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
 
 	}
 

@@ -4,3 +4,12 @@ Grades: [34.0, 12.0, 78.0, 89.0] | Average: 53.25 | Letter Grade: D
 Grades: [88.0, 77.0, 99.0, 97.0, 99.0] | Average: 92.00 | Letter Grade: A
 Grades: [45.0, 99.0]      | Average: 72.00 | Letter Grade: C
 Grades: [45.0, 89.0, 34.0, 23.0] | Average: 47.75 | Letter Grade: D
+Grades: [45.0, 98.0] | Average: 71.50 | Letter Grade: C
+Grades: [45.0, 34.0] | Average: 39.50 | Letter Grade: D
+Grades: [34.0, 77.0] | Average: 55.50 | Letter Grade: D
+Grades: [56.0, 74.0] | Average: 65.00 | Letter Grade: D
+Grades: [98.0, 56.0, 97.0] | Average: 83.67 | Letter Grade: B
+Grades: [45.0, 98.0] | Average: 71.50 | Letter Grade: C
+"2026-11-25 13:31:50" | Grades: [45.0, 98.0] | Average: 71.50 | Letter Grade: C
+"2026-11-25 13:55:46" | Grades: [19.0, 100.0] | Average: 59.50 | Letter Grade: D
+2026-11-25 14:43:02 | Grades: [45.0, 34.0, 56.0] | Average: 45.00 | Letter Grade: D

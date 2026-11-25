@@ -1,4 +1,4 @@
-package FileHandlingForStudentGrade;
+package RepositoryOrDataAccess;
 
 import java.io.IOException;
 
@@ -9,7 +9,7 @@ import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.Locale;
 
-import StudentAverageConsole.GradeModel;
+import EntityOrDTO.GradeModel;
 
 public class GradeFileService {
 

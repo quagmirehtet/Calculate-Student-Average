@@ -1,10 +1,12 @@
-package StudentAverageConsole;
+package UIorController;
 
 import java.io.IOException;
 
 import java.util.*;
 
-import FileHandlingForStudentGrade.GradeFileService;
+import BusinessLogic.ServiceGrade;
+import EntityOrDTO.GradeModel;
+import RepositoryOrDataAccess.GradeFileService;
 
 public class Main {
 

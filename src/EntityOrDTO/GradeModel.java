@@ -1,4 +1,4 @@
-package StudentAverageConsole;
+package EntityOrDTO;
 
 import java.util.*;
 

@@ -1,7 +1,9 @@
-package StudentAverageConsole;
+package BusinessLogic;
 
 import java.util.InputMismatchException;
 import java.util.Scanner;
+
+import EntityOrDTO.GradeModel;
 
 public class ServiceGrade {
 

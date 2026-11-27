@@ -7,8 +7,6 @@ import EntityOrDTO.GradeModel;
 
 public class ServiceGrade {
 
-
-
 	public static char calculateAvgGrade(double grade) {
 
 		if (grade >= 90 && grade <= 100)
@@ -22,6 +20,12 @@ public class ServiceGrade {
 	}
 
 	public static double calculateTotalAvg(GradeModel model) {
+		
+		if(model.getCount() == 0) {
+			
+			return 0.0;
+			
+		}
 
 		double total = 0;
 
@@ -35,8 +39,7 @@ public class ServiceGrade {
 
 	}
 
-	public static void readHowManyGrade(GradeModel model,
-			Scanner scanner) {
+	public static void readHowManyGrade(GradeModel model, Scanner scanner) {
 
 		int numberOfGrade = 0;
 
@@ -76,6 +79,29 @@ public class ServiceGrade {
 			}
 		}
 
+	}
+
+	public static GradeModel studentProfile(Scanner scanner) {
+
+		while (true) {
+
+			try {
+				System.out.print("Enter Student ID: ");
+				int stuId = Integer.parseInt(scanner.nextLine().trim());
+
+				System.out.print("Enter Student Name: ");
+				String stuName = scanner.nextLine();
+
+				return new GradeModel(stuId, stuName);
+			} catch (NumberFormatException e) {
+				System.out.println("Invalid ID! Please enter numbers only.");
+			} catch (IllegalArgumentException e) {
+			
+				System.out.println(	e.getMessage());
+
+			}
+
+		}
 	}
 
 }

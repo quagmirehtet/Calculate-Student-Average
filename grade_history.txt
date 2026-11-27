@@ -14,3 +14,9 @@ Grades: [45.0, 98.0] | Average: 71.50 | Letter Grade: C
 "2026-11-25 13:55:46" | Grades: [19.0, 100.0] | Average: 59.50 | Letter Grade: D
 2026-11-25 14:43:02 | Grades: [45.0, 34.0, 56.0] | Average: 45.00 | Letter Grade: D
 2026-11-25 21:40:30 | Grades: [56.0, 89.0, 99.0, 98.0] | Average: 85.50 | Letter Grade: B
+2026-11-25 22:21:46 | Grades: [69.0, 98.0] | Average: 83.50 | Letter Grade: B
+2026-11-26 21:22:28 | Grades: [87.0, 98.0, 99.0] | Average: 94.67 | Letter Grade: A
+2026-11-27 07:51:32 | Grades: [56.0, 4.0, 99.0, 96.0, 96.0] | Average: 70.20 | Letter Grade: C
+2026-11-27 08:53:37 | Grades: [89.0, 98.0] | Average: 93.50 | Letter Grade: A
+2026-11-27 09:00:49 | Grades: [0.0, 0.0] | Average: 0.00 | Letter Grade: D
+2026-11-27 09:13:47 | ID: 4 | Name: zwe marn htet | Grades: [98.0, 99.0, 97.0, 96.0, 99.0] | Average: 97.80 | Letter Grade: A

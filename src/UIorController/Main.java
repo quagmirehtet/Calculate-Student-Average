@@ -17,7 +17,9 @@ public class Main {
 		String ans = "";
 
 		do {
-			GradeModel model = new GradeModel();
+			GradeModel model =
+
+					ServiceGrade.studentProfile(scanner);
 
 			ServiceGrade.readHowManyGrade(model, scanner);
 
@@ -31,26 +33,27 @@ public class Main {
 
 			try {
 				GradeFileService.saveResult(model, average, letterGrade);
-				
+
 				System.out.println("Result saved to grade_history.txt");
-				
+
 			} catch (IOException e) {
-				System.out.println("Cannot save file : "+e.getMessage());
+				System.out.println("Cannot save file : " + e.getMessage());
 			}
 
 			System.out.print("Do you want to continue (y/n)? ");
 			ans = scanner.nextLine().trim();
 
 		} while (ans.equalsIgnoreCase("y"));
-		
+
 		try {
-			
+
 			System.out.println("\n--- Grade History ---");
-		
+
 			GradeFileService.showHistory();
 		} catch (IOException e) {
-			// TODO Auto-generated catch block
-			e.printStackTrace();
+
+			System.out.println("No saved history yet." + e.getMessage());
+
 		}
 
 	}

@@ -23,19 +23,16 @@ public class GradeFileService {
 
 	public static void saveResult(GradeModel model, double average, char letterGrade) throws IOException {
 
-		String line = String.format(Locale.ROOT, "%s | Grades: %s | Average: %.2f | Letter Grade: %c%n",
-				LocalDateTime.now().format(TIMESTAMP), model.getGrades(), average, letterGrade);
+		String line = String.format(Locale.ROOT,
+				"%s | ID: %d | Name: %s | Grades: %s | Average: %.2f | Letter Grade: %c%n",
+				LocalDateTime.now().format(TIMESTAMP), model.getStudentId(), model.getStudentName(), model.getGrades(),
+				average, letterGrade);
 
 		Files.writeString(HISTORY_FILE, line, StandardOpenOption.CREATE, StandardOpenOption.APPEND);
 
 	}
 
 	public static void showHistory() throws IOException {
-
-		if (Files.notExists(HISTORY_FILE)) {
-			System.out.println("No saved history yet.");
-			return;
-		}
 
 		System.out.println(Files.readString(HISTORY_FILE));
 

@@ -63,5 +63,10 @@ public class GradeModel {
 		return grades.size();
 
 	}
+	
+	@Override
+    public String toString() {
+        return String.format("ID: %d | Name: %s | Grades: %s", studentId, studentName, grades);
+    }
 
 }

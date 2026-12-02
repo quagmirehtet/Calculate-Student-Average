@@ -37,8 +37,22 @@ public class Main {
 						System.out.print("Enter Student ID: ");
 						int stuId = Integer.parseInt(scanner.nextLine().trim());
 
-						System.out.print("Enter Student Name: ");
-						String stuName = scanner.nextLine();
+						String stuName;
+						while (true) {
+
+							System.out.print("Enter Student Name: ");
+							stuName = scanner.nextLine().trim();
+							if (!stuName.isBlank() || stuName.matches("[a-zA-z\\s]+")) {
+
+								System.out.println("Invalid Input. Please enter student's name.");
+								
+								continue;
+
+							}  
+							
+							break;
+
+						}
 
 						model = new GradeModel(stuId, stuName);
 
@@ -75,7 +89,7 @@ public class Main {
 							} catch (IllegalArgumentException e) {
 								System.out.println(e.getMessage());
 							}
-							
+
 						}
 
 						double average = ServiceGrade.calculateTotalAvg(model);
